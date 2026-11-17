@@ -1,0 +1,6 @@
+.venv/
+edgar_cache/
+*.log
+__pycache__/
+.DS_Store
+data/
